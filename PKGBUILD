@@ -3,12 +3,12 @@
 pkgname=mono-greeter-bin
 _pkgname=mono-greeter
 pkgver=0.1.3
-pkgrel=1
+pkgrel=2
 pkgdesc="A keyboard-first greeter for greetd, in a terminal: cage + foot + ratatui (prebuilt binary)"
 arch=('x86_64')
 url="https://github.com/rafiibrahim8/mono-greeter"
 license=('MIT')
-depends=('cage' 'foot' 'gcc-libs' 'glibc' 'greetd' 'systemd')
+depends=('cage' 'foot' 'libgcc' 'glibc' 'greetd' 'systemd')
 optdepends=('ttf-hack-nerd: the intended font (otherwise the default monospace font)'
             'kwallet-pam: unlock KDE Wallet at login'
             'gnome-keyring: unlock GNOME Keyring at login'
