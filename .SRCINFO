@@ -1,14 +1,14 @@
 pkgbase = mono-greeter-bin
 	pkgdesc = A keyboard-first greeter for greetd, in a terminal: cage + foot + ratatui (prebuilt binary)
 	pkgver = 0.1.3
-	pkgrel = 1
+	pkgrel = 2
 	url = https://github.com/rafiibrahim8/mono-greeter
 	install = mono-greeter-bin.install
 	arch = x86_64
 	license = MIT
 	depends = cage
 	depends = foot
-	depends = gcc-libs
+	depends = libgcc
 	depends = glibc
 	depends = greetd
 	depends = systemd
